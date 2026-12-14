@@ -10,6 +10,10 @@ updates:
       - 'dependencies'
     cooldown:
       default-days: 7
+    groups:
+      github-actions-minor-patch:
+        patterns: ['*']
+        update-types: ['minor', 'patch']
   - package-ecosystem: 'pip'
     directory: '/'
     schedule:
@@ -19,3 +23,7 @@ updates:
       - 'dependencies'
     cooldown:
       default-days: 7
+    groups:
+      pip-minor-patch:
+        patterns: ['*']
+        update-types: ['minor', 'patch']
